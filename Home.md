@@ -14,4 +14,8 @@
 
 ## Links
 
-* [Data repository](https://datapub.fz-juelich.de/slcs/airs)
+* [AIRS/Aqua Observations of Gravity Waves](https://datapub.fz-juelich.de/slcs/airs/gravity_waves)
+
+* [AIRS/Aqua Observations of non-LTE Emissions](https://datapub.fz-juelich.de/slcs/airs/nlte)
+
+* [AIRS/Aqua Observations of Volcanic Emissions](https://datapub.fz-juelich.de/slcs/airs/volcanoes)
